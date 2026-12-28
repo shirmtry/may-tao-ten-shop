@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Goi y ten shop hay theo nganh hang va phong cach: de thuong, sang, toi gian, hai huoc, thuan Viet" />
+    <title>May Tao Ten Shop — Công cụ online miễn phí, riêng tư</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="hero">
+        <div class="hero-badge">✨</div>
+        <h1>Máy Tạo Tên Shop</h1>
+        <p class="hero-sub">Chưa nghĩ ra tên shop? Chọn ngành, chọn phong cách, bấm một cái là có cả chục cái tên để chọn.</p>
+        <span class="privacy">🔒 Chạy 100% trên trình duyệt — dữ liệu không rời máy bạn</span>
+      </header>
+      <main>
+      <section class="card">
+        <h2>Chọn ngành &amp; phong cách</h2>
+        <div class="grid grid-2">
+          <div class="field"><label>Ngành hàng</label><select id="cat"></select></div>
+          <div class="field"><label>Phong cách</label><select id="style"><option value="cute">Dễ thương</option><option value="sang">Sang / tinh tế</option><option value="toigian">Tối giản</option><option value="vui">Hài hước</option><option value="viet">Thuần Việt</option></select></div>
+        </div>
+        <button class="btn primary" id="btn-gen">🎲 Tạo tên</button>
+      </section>
+      <section class="card">
+        <h2>Gợi ý cho bạn</h2>
+        <div class="list" id="results"></div>
+      </section>
+      <section class="card">
+        <h2>⭐ Tên đã lưu</h2>
+        <div class="list" id="favs"></div>
+      </section>
+      </main>
+      <footer>
+        <p>Làm bằng ❤️ · Riêng tư 100% · Miễn phí mãi mãi</p>
+        <p>☕ Donate: MB Bank <b>0374756847</b></p>
+      </footer>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
